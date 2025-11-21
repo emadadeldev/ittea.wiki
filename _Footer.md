@@ -4,11 +4,11 @@
 2. Paste any of the following commands:
 
 ```PowerShell
-irm bit.ly/ittea | iex
+irm bit.ly/ittco | iex
 ```
 
 > If URL is blocked in your region try:
 
 ```PowerShell
-irm raw.githubusercontent.com/emadadel4/itt/main/itt.ps1 | iex
+irm raw.githubusercontent.com/emadadeldev/ittea/main/itt.ps1 | iex
 ```
